@@ -470,5 +470,17 @@
     "logoUrl": "",
     "httpHeaders": {},
     "isActive": true
+  },
+  {
+    "id": 37,
+    "name": "CANAL 7 NEUQUÉN (TELEFE)",
+    "shortName": "C7N",
+    "category": "Deportes",
+    "playerType": "hls",
+    "streamUrl": "https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8",
+    "webUrl": "",
+    "logoUrl": "https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png",
+    "httpHeaders": {},
+    "isActive": true
   }
 ]
