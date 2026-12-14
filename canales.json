@@ -141,7 +141,7 @@
     "shortName": "LATELE",
     "category": "Nacional",
     "playerType": "hls",
-    "streamUrl": "https://rds3tf.desdeparaguay.net/latele/latele_int_med/playlist.m3u8?k=825312f422ab9b71702b6d870eba0fbecf50eb590a8ebba86118d704adfe561b&exp=1797061066",
+    "streamUrl": "https://rds3tf.desdeparaguay.net/latele/latele_int_med/playlist.m3u8?k=b7fef740ade75d21a8cc28c197eb7543157187a84e73c93bcabad2b917d00200&exp=1797208565",
     "webUrl": "",
     "logoUrl": "https://i.imgur.com/Qcf6Qev.png",
     "httpHeaders": {},
