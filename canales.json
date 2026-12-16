@@ -47,7 +47,7 @@
     "shortName": "NPY",
     "category": "Noticias",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?k=8884feaa2feeb089ac82f921f0d026c39b4b3a29ef6e07bdd7f150d010da0dbb&exp=1797319249",
+    "streamUrl": "https://copacotf.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?k=e026585334b2ddd86ceb51641b9976dc3af904d79050a01ba8dc1db4d4eb8fad&exp=1797407736",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/npy.png",
     "httpHeaders": {
@@ -115,7 +115,7 @@
     "shortName": "ÑTV",
     "category": "Noticias",
     "playerType": "hls",
-    "streamUrl": "https://cp43.host-live.com:19360/nandutiam/480p.m3u8",
+    "streamUrl": "https://copaco.desdeparaguay.net/nandutitv/nandutitv_baja/playlist.m3u8",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/nanduti-tv.png",
     "httpHeaders": {
@@ -141,7 +141,7 @@
     "shortName": "LATELE",
     "category": "Nacional",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?k=fc1885fd3a10bef6afa93b23540977c29fb61cd862d05b91640beb7045613db4&exp=1797319234",
+    "streamUrl": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?k=34517a59bd950bd79ea1fa365fd19859cc537d5a6506b37922686657e512c84e&exp=1797407739",
     "webUrl": "",
     "logoUrl": "https://i.imgur.com/Qcf6Qev.png",
     "httpHeaders": {},
@@ -153,7 +153,7 @@
     "shortName": "MON",
     "category": "Noticias",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/monumentaltv/monumentaltv_py_med/playlist.m3u8?k=fc1885fd3a10bef6afa93b23540977c29fb61cd862d05b91640beb7045613db4&exp=1797319234",
+    "streamUrl": "https://copacotf.desdeparaguay.net/monumentaltv/monumentaltv_py_med/playlist.m3u8?k=e026585334b2ddd86ceb51641b9976dc3af904d79050a01ba8dc1db4d4eb8fad&exp=1797407736",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/monumental-tv.png",
     "httpHeaders": {
