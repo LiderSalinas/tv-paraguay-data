@@ -19,7 +19,7 @@
     "shortName": "TF",
     "category": "Nacional",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?k=4a0b03aa823e9b1de595e64b7bf5ffc4c3b03d1a96e8515fe472602428097c56&exp=1797580212",
+    "streamUrl": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_med/playlist.m3u8?k=8ea46ab494521462db21d655c0d92886d9d30ede52a0d4c7122846c2e1486b48&exp=1797634818",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/telefuturo.png",
     "httpHeaders": {
