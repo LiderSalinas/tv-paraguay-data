@@ -141,7 +141,7 @@
     "shortName": "LATELE",
     "category": "Nacional",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?k=bb247ead6c9d5eb34325f72ed21b70f9d051670c165ead458f1ef4779a7a33e9&exp=1797666162",
+    "streamUrl": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?k=9843e3f3c0a2215b982d1c7254990b00191f785ad9848380f5d16961647782ac&exp=1797678394",
     "webUrl": "",
     "logoUrl": "https://i.imgur.com/Qcf6Qev.png",
     "httpHeaders": {},
@@ -153,7 +153,7 @@
     "shortName": "MON",
     "category": "Noticias",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/monumentaltv/monumentaltv_py_alta/playlist.m3u8?k=4a0b03aa823e9b1de595e64b7bf5ffc4c3b03d1a96e8515fe472602428097c56&exp=1797580212",
+    "streamUrl": "https://copacotf.desdeparaguay.net/monumentaltv/monumentaltv_py_baja/playlist.m3u8?k=9843e3f3c0a2215b982d1c7254990b00191f785ad9848380f5d16961647782ac&exp=1797678394",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/monumental-tv.png",
     "httpHeaders": {
@@ -245,7 +245,7 @@
     "shortName": "VENUS",
     "category": "Musica",
     "playerType": "hls",
-    "streamUrl": "https://zn1gen.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+    "streamUrl": "https://copacogen.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8?k=6f36a346180e6721911af7a2f42177525b11e0958263b2335226294c7ed3a568&exp=1781066381",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/venus-media.png",
     "httpHeaders": {
