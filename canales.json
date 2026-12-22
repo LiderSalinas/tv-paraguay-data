@@ -19,7 +19,7 @@
     "shortName": "TF",
     "category": "Nacional",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_med/playlist.m3u8?k=befbe9f37788fe30306a2b056c6c19e245926d1cb5377993a491f3f15ca5618a&exp=1797839382",
+    "streamUrl": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_med/playlist.m3u8?k=9d3f1b2ad9b2de42fe6824a3d4108e00b5cd44c625491a275c32b9add4084bab&exp=1797923314",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/telefuturo.png",
     "httpHeaders": {
@@ -47,7 +47,7 @@
     "shortName": "NPY",
     "category": "Noticias",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/npy/npy_py_baja/playlist.m3u8?k=b3866e4aa4bed3752f03431a89c333366488f1d82ebcba9b636762e814d7fe00&exp=1797839244",
+    "streamUrl": "https://copacotf.desdeparaguay.net/npy/npy_py_baja/playlist.m3u8?k=9d3f1b2ad9b2de42fe6824a3d4108e00b5cd44c625491a275c32b9add4084bab&exp=1797923314",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/npy.png",
     "httpHeaders": {
@@ -141,7 +141,7 @@
     "shortName": "LATELE",
     "category": "Nacional",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?k=98ef3c3c9167cc44ea899efb5a1b7dae793da8785afce701a9d15770331b9fad&exp=1797839243",
+    "streamUrl": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?k=9d3f1b2ad9b2de42fe6824a3d4108e00b5cd44c625491a275c32b9add4084bab&exp=1797923314",
     "webUrl": "",
     "logoUrl": "https://i.imgur.com/Qcf6Qev.png",
     "httpHeaders": {},
@@ -153,7 +153,7 @@
     "shortName": "MON",
     "category": "Noticias",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/monumentaltv/monumentaltv_py_baja/playlist.m3u8?k=98ef3c3c9167cc44ea899efb5a1b7dae793da8785afce701a9d15770331b9fad&exp=1797839243",
+    "streamUrl": "https://copacotf.desdeparaguay.net/monumentaltv/monumentaltv_py_med/playlist.m3u8?k=9d3f1b2ad9b2de42fe6824a3d4108e00b5cd44c625491a275c32b9add4084bab&exp=1797923314",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/monumental-tv.png",
     "httpHeaders": {
