@@ -19,7 +19,7 @@
     "shortName": "TF",
     "category": "Nacional",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_med/playlist.m3u8?k=43032167e82dc88d0a4217f0ae3f9877864c7bbb3c5547183b6e21e149334091&exp=1798269588",
+    "streamUrl": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_med/playlist.m3u8?k=ca7207197002a7b3f4d1d51f0a2b9e56b5ce8e83fcd5fdc18a0d5ff96ebaeb49&exp=1798355434",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/telefuturo.png",
     "httpHeaders": {
@@ -47,7 +47,7 @@
     "shortName": "NPY",
     "category": "Noticias",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/npy/npy_py_baja/playlist.m3u8?k=43032167e82dc88d0a4217f0ae3f9877864c7bbb3c5547183b6e21e149334091&exp=1798269588",
+    "streamUrl": "https://copacotf.desdeparaguay.net/npy/npy_py_baja/playlist.m3u8?k=ca7207197002a7b3f4d1d51f0a2b9e56b5ce8e83fcd5fdc18a0d5ff96ebaeb49&exp=1798355434",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/npy.png",
     "httpHeaders": {
@@ -141,7 +141,7 @@
     "shortName": "LATELE",
     "category": "Nacional",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?k=f938396fface373f39699cbfc656faeca25792db07cf761d830b2115d14661ee&exp=1798269589",
+    "streamUrl": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?k=ca7207197002a7b3f4d1d51f0a2b9e56b5ce8e83fcd5fdc18a0d5ff96ebaeb49&exp=1798355434",
     "webUrl": "",
     "logoUrl": "https://i.imgur.com/Qcf6Qev.png",
     "httpHeaders": {},
