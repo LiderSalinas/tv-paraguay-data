@@ -19,7 +19,7 @@
     "shortName": "TF",
     "category": "Nacional",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_med/playlist.m3u8?k=48f0c64a71dbd0e42d9b2ea669035a55d670c9c2a3f302717b4aec5f81d133c4&exp=1798614755",
+    "streamUrl": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_med/playlist.m3u8?k=d28505dbd94a79bfe63e092ff29eb5dd82df41025fa65a6fa0afa9fab2480b2c&exp=1798703649",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/telefuturo.png",
     "httpHeaders": {
@@ -47,7 +47,7 @@
     "shortName": "NPY",
     "category": "Noticias",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/npy/npy_py_med/playlist.m3u8?k=48f0c64a71dbd0e42d9b2ea669035a55d670c9c2a3f302717b4aec5f81d133c4&exp=1798614755",
+    "streamUrl": "https://copacotf.desdeparaguay.net/npy/npy_py_med/playlist.m3u8?k=4cd5137520e8f4d7061af9128007bf56a45f914832654b0c48a1cc385d4041c3&exp=1798703648",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/npy.png",
     "httpHeaders": {
@@ -141,7 +141,7 @@
     "shortName": "LATELE",
     "category": "Nacional",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?k=48f0c64a71dbd0e42d9b2ea669035a55d670c9c2a3f302717b4aec5f81d133c4&exp=1798614755",
+    "streamUrl": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?k=4cd5137520e8f4d7061af9128007bf56a45f914832654b0c48a1cc385d4041c3&exp=1798703648",
     "webUrl": "",
     "logoUrl": "https://i.imgur.com/Qcf6Qev.png",
     "httpHeaders": {},
@@ -153,7 +153,7 @@
     "shortName": "MON",
     "category": "Noticias",
     "playerType": "hls",
-    "streamUrl": "https://copacotf.desdeparaguay.net/monumentaltv/monumentaltv_py_med/playlist.m3u8?k=48f0c64a71dbd0e42d9b2ea669035a55d670c9c2a3f302717b4aec5f81d133c4&exp=1798614755",
+    "streamUrl": "https://copacotf.desdeparaguay.net/monumentaltv/monumentaltv_py_med/playlist.m3u8?k=d28505dbd94a79bfe63e092ff29eb5dd82df41025fa65a6fa0afa9fab2480b2c&exp=1798703649",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/monumental-tv.png",
     "httpHeaders": {
@@ -205,7 +205,7 @@
     "shortName": "UNI",
     "category": "Nacional",
     "playerType": "hls",
-    "streamUrl": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8",
+    "streamUrl": "http://45.170.130.224:8000/play/a04y/index.m3u8?hls",
     "webUrl": "",
     "logoUrl": "https://cdn.jsdelivr.net/gh/LiderSalinas/tv-paraguay-data@main/logos/unicanal.png",
     "httpHeaders": {
